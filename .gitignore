@@ -1,0 +1,6 @@
+build/
+*.o
+os_sim
+os_sim_tsan
+logs/*.log
+*.zip
