@@ -1,0 +1,62 @@
+[+00.000208s] [INFO    ] Simülasyon başlatılıyor -> Yapılandırma: configs/exp4_bottleneck.conf | Log: logs/exp4_bottleneck.log | Süre: 60 sn | Tampon: 1 | İş Parçacığı: 14 | Kilitlenme Test Modu: KAPALI
+[+00.000389s] [INFO    ] Üretici P1 başlatıldı (hedef: A, aralık: 50 ms)
+[+00.000417s] [INFO    ] Üretici P2 başlatıldı (hedef: A, aralık: 50 ms)
+[+00.000450s] [INFO    ] Üretici P3 başlatıldı (hedef: A, aralık: 50 ms)
+[+00.000497s] [INFO    ] Üretici P4 başlatıldı (hedef: A, aralık: 50 ms)
+[+00.000544s] [INFO    ] Tüketici C1 başlatıldı (kaynak: A, süre: 10 ms)
+[+00.000594s] [INFO    ] Tüketici C2 başlatıldı (kaynak: A, süre: 10 ms)
+[+00.000646s] [INFO    ] Tüketici C3 başlatıldı (kaynak: A, süre: 10 ms)
+[+00.000695s] [INFO    ] Tüketici C4 başlatıldı (kaynak: A, süre: 10 ms)
+[+00.000742s] [INFO    ] Tüketici C5 başlatıldı (kaynak: A, süre: 10 ms)
+[+00.000791s] [INFO    ] Tüketici C6 başlatıldı (kaynak: A, süre: 10 ms)
+[+00.000838s] [INFO    ] Tüketici C7 başlatıldı (kaynak: A, süre: 10 ms)
+[+00.000887s] [INFO    ] Tüketici C8 başlatıldı (kaynak: A, süre: 10 ms)
+[+00.000932s] [INFO    ] Tüketici C9 başlatıldı (kaynak: A, süre: 10 ms)
+[+00.000977s] [INFO    ] Tüketici C10 başlatıldı (kaynak: A, süre: 10 ms)
+[+60.000428s] [INFO    ] Simülasyon süresi (60 sn) doldu; temiz kapanış başlatılıyor...
+[+60.000475s] [INFO    ] Tüketici C2 temiz biçimde sonlandı (tüketilen: 463, üretilen: 0)
+[+60.000535s] [INFO    ] Tüketici C4 temiz biçimde sonlandı (tüketilen: 464, üretilen: 0)
+[+60.000583s] [INFO    ] Tüketici C8 temiz biçimde sonlandı (tüketilen: 469, üretilen: 0)
+[+60.000591s] [INFO    ] Tüketici C6 temiz biçimde sonlandı (tüketilen: 461, üretilen: 0)
+[+60.000602s] [INFO    ] Tüketici C5 temiz biçimde sonlandı (tüketilen: 467, üretilen: 0)
+[+60.000615s] [INFO    ] Tüketici C1 temiz biçimde sonlandı (tüketilen: 461, üretilen: 0)
+[+60.000635s] [INFO    ] Tüketici C7 temiz biçimde sonlandı (tüketilen: 464, üretilen: 0)
+[+60.000639s] [INFO    ] Tüketici C3 temiz biçimde sonlandı (tüketilen: 466, üretilen: 0)
+[+60.000641s] [INFO    ] Tüketici C10 temiz biçimde sonlandı (tüketilen: 466, üretilen: 0)
+[+60.000676s] [INFO    ] Tüketici C9 temiz biçimde sonlandı (tüketilen: 470, üretilen: 0)
+[+60.002131s] [INFO    ] Üretici P4 temiz biçimde sonlandı (üretilen: 1163)
+[+60.002224s] [INFO    ] Üretici P3 temiz biçimde sonlandı (üretilen: 1163)
+[+60.002271s] [INFO    ] Üretici P2 temiz biçimde sonlandı (üretilen: 1163)
+[+60.002276s] [INFO    ] Üretici P1 temiz biçimde sonlandı (üretilen: 1162)
+[+60.002389s] [STATS   ] ==========================================================================
+[+60.002392s] [STATS   ]                     PERFORMANS VE KİLİTLENME ANALİZ ÖZETİ                 
+[+60.002392s] [STATS   ] ==========================================================================
+[+60.002393s] [STATS   ] Gerçek Çalışma Süresi       : 60.002 sn (Hedef: 60 sn)
+[+60.002394s] [STATS   ] Toplam Üretilen Öğe         : 4651 (Verim: 77.51 öğe/sn)
+[+60.002394s] [STATS   ] Toplam Tüketilen Öğe        : 4651 (Verim: 77.51 öğe/sn)
+[+60.002475s] [STATS   ] Ortalama Bekleme Süresi     : 59.291 ms/girişim (En yüksek: 412.970 ms)
+[+60.002476s] [STATS   ] İş Parçacığı Bloke Süresi   : Toplam 552094.247 ms | Ort: 39435.303 ms/thread | Uzun bloke (>200ms): 8
+[+60.002477s] [STATS   ] Kilitlenme (Deadlock)       : 0 adet (Sıklık: 0.00 adet/dk) | Kurtarma: 0 | Geri çekilme: 0
+[+60.002478s] [STATS   ] WFG Tarama / Çekişme        : 2328 tarama | Toplam kaynak çekişmesi: 316
+[+60.002479s] [STATS   ] CPU Kullanımı               : 1.539 sn (Kullanıcı: 0.410 sn, Sistem: 1.129 sn, Oran: 2.56%)
+[+60.002479s] [STATS   ] --------------------------------------------------------------------------
+[+60.002480s] [STATS   ] Tampon Bazlı Durum:
+[+60.002481s] [STATS   ]   Tampon A    [kap: 5, kalan: 0] -> Üretim:   4651 | Tüketim:   4651 | Kilit:   9302 | Çekişme:   316
+[+60.002481s] [STATS   ] --------------------------------------------------------------------------
+[+60.002490s] [STATS   ] İş Parçacığı Bazlı Metrikler:
+[+60.002491s] [STATS   ]   Kimlik   Rol         Üretim Tüketim Ort.Bek(ms)   Bloke(ms) GeriÇek
+[+60.002493s] [STATS   ]   P1       Üretici       1162        0       0.005       0.000        0
+[+60.002493s] [STATS   ]   P2       Üretici       1163        0       0.005       0.000        0
+[+60.002494s] [STATS   ]   P3       Üretici       1163        0       0.004       0.000        0
+[+60.002495s] [STATS   ]   P4       Üretici       1163        0       0.003       0.000        0
+[+60.002496s] [STATS   ]   C1       Tüketici         0      461     119.602   55255.921        0
+[+60.002497s] [STATS   ]   C2       Tüketici         0      463     119.033   55231.207        0
+[+60.002498s] [STATS   ]   C3       Tüketici         0      466     118.198   55198.469        0
+[+60.002499s] [STATS   ]   C4       Tüketici         0      464     118.752   55219.787        0
+[+60.002500s] [STATS   ]   C5       Tüketici         0      467     117.926   55189.130        0
+[+60.002501s] [STATS   ]   C6       Tüketici         0      461     119.586   55248.679        0
+[+60.002502s] [STATS   ]   C7       Tüketici         0      464     118.756   55221.473        0
+[+60.002502s] [STATS   ]   C8       Tüketici         0      469     117.379   55168.028        0
+[+60.002503s] [STATS   ]   C9       Tüketici         0      470     117.113   55160.426        0
+[+60.002504s] [STATS   ]   C10      Tüketici         0      466     118.204   55201.126        0
+[+60.002505s] [STATS   ] ==========================================================================

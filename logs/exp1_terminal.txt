@@ -1,0 +1,32 @@
+[+00.000183s] [INFO    ] Simülasyon başlatılıyor -> Yapılandırma: configs/exp1_low.conf | Log: logs/exp1_low.log | Süre: 60 sn | Tampon: 1 | İş Parçacığı: 4 | Kilitlenme Test Modu: KAPALI
+[+00.000274s] [INFO    ] Üretici P1 başlatıldı (hedef: A, aralık: 10 ms)
+[+00.000299s] [INFO    ] Üretici P2 başlatıldı (hedef: A, aralık: 10 ms)
+[+00.000328s] [INFO    ] Tüketici C1 başlatıldı (kaynak: A, süre: 10 ms)
+[+00.000352s] [INFO    ] Tüketici C2 başlatıldı (kaynak: A, süre: 10 ms)
+[+60.000905s] [INFO    ] Simülasyon süresi (60 sn) doldu; temiz kapanış başlatılıyor...
+[+60.003737s] [INFO    ] Üretici P2 temiz biçimde sonlandı (üretilen: 5801)
+[+60.003792s] [INFO    ] Tüketici C2 temiz biçimde sonlandı (tüketilen: 5798, üretilen: 0)
+[+60.003927s] [INFO    ] Üretici P1 temiz biçimde sonlandı (üretilen: 5802)
+[+60.003941s] [INFO    ] Tüketici C1 temiz biçimde sonlandı (tüketilen: 5799, üretilen: 0)
+[+60.005038s] [STATS   ] ==========================================================================
+[+60.005046s] [STATS   ]                     PERFORMANS VE KİLİTLENME ANALİZ ÖZETİ                 
+[+60.005048s] [STATS   ] ==========================================================================
+[+60.005051s] [STATS   ] Gerçek Çalışma Süresi       : 60.005 sn (Hedef: 60 sn)
+[+60.005054s] [STATS   ] Toplam Üretilen Öğe         : 11603 (Verim: 193.37 öğe/sn)
+[+60.005056s] [STATS   ] Toplam Tüketilen Öğe        : 11597 (Verim: 193.27 öğe/sn)
+[+60.005060s] [STATS   ] Ortalama Bekleme Süresi     : 0.021 ms/girişim (En yüksek: 10.264 ms)
+[+60.005063s] [STATS   ] İş Parçacığı Bloke Süresi   : Toplam 20.496 ms | Ort: 5.124 ms/thread | Uzun bloke (>200ms): 0
+[+60.005066s] [STATS   ] Kilitlenme (Deadlock)       : 0 adet (Sıklık: 0.00 adet/dk) | Kurtarma: 0 | Geri çekilme: 0
+[+60.005068s] [STATS   ] WFG Tarama / Çekişme        : 2329 tarama | Toplam kaynak çekişmesi: 695
+[+60.005071s] [STATS   ] CPU Kullanımı               : 1.520 sn (Kullanıcı: 0.739 sn, Sistem: 0.781 sn, Oran: 2.53%)
+[+60.005073s] [STATS   ] --------------------------------------------------------------------------
+[+60.005074s] [STATS   ] Tampon Bazlı Durum:
+[+60.005078s] [STATS   ]   Tampon A    [kap: 6, kalan: 6] -> Üretim:  11603 | Tüketim:  11597 | Kilit:  23200 | Çekişme:   695
+[+60.005079s] [STATS   ] --------------------------------------------------------------------------
+[+60.005081s] [STATS   ] İş Parçacığı Bazlı Metrikler:
+[+60.005084s] [STATS   ]   Kimlik   Rol         Üretim Tüketim Ort.Bek(ms)   Bloke(ms) GeriÇek
+[+60.005087s] [STATS   ]   P1       Üretici       5802        0       0.034       0.000        0
+[+60.005090s] [STATS   ]   P2       Üretici       5801        0       0.035       0.000        0
+[+60.005093s] [STATS   ]   C1       Tüketici         0     5799       0.006      10.264        0
+[+60.005096s] [STATS   ]   C2       Tüketici         0     5798       0.006      10.233        0
+[+60.005097s] [STATS   ] ==========================================================================

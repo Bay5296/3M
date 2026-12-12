@@ -1,0 +1,80 @@
+[+00.000396s] [INFO    ] Simülasyon başlatılıyor -> Yapılandırma: configs/exp2_high.conf | Log: logs/exp2_high.log | Süre: 60 sn | Tampon: 1 | İş Parçacığı: 20 | Kilitlenme Test Modu: KAPALI
+[+00.000620s] [INFO    ] Üretici P2 başlatıldı (hedef: A, aralık: 10 ms)
+[+00.000643s] [INFO    ] Üretici P1 başlatıldı (hedef: A, aralık: 10 ms)
+[+00.000655s] [INFO    ] Üretici P3 başlatıldı (hedef: A, aralık: 10 ms)
+[+00.000680s] [INFO    ] Üretici P4 başlatıldı (hedef: A, aralık: 10 ms)
+[+00.000716s] [INFO    ] Üretici P5 başlatıldı (hedef: A, aralık: 10 ms)
+[+00.000775s] [INFO    ] Üretici P6 başlatıldı (hedef: A, aralık: 10 ms)
+[+00.000819s] [INFO    ] Üretici P7 başlatıldı (hedef: A, aralık: 10 ms)
+[+00.000845s] [INFO    ] Üretici P8 başlatıldı (hedef: A, aralık: 10 ms)
+[+00.000947s] [INFO    ] Üretici P10 başlatıldı (hedef: A, aralık: 10 ms)
+[+00.000972s] [INFO    ] Üretici P9 başlatıldı (hedef: A, aralık: 10 ms)
+[+00.000995s] [INFO    ] Tüketici C1 başlatıldı (kaynak: A, süre: 10 ms)
+[+00.001029s] [INFO    ] Tüketici C2 başlatıldı (kaynak: A, süre: 10 ms)
+[+00.001107s] [INFO    ] Tüketici C4 başlatıldı (kaynak: A, süre: 10 ms)
+[+00.001142s] [INFO    ] Tüketici C3 başlatıldı (kaynak: A, süre: 10 ms)
+[+00.001157s] [INFO    ] Tüketici C5 başlatıldı (kaynak: A, süre: 10 ms)
+[+00.001224s] [INFO    ] Tüketici C6 başlatıldı (kaynak: A, süre: 10 ms)
+[+00.001267s] [INFO    ] Tüketici C7 başlatıldı (kaynak: A, süre: 10 ms)
+[+00.001304s] [INFO    ] Tüketici C8 başlatıldı (kaynak: A, süre: 10 ms)
+[+00.001385s] [INFO    ] Tüketici C10 başlatıldı (kaynak: A, süre: 10 ms)
+[+00.001394s] [INFO    ] Tüketici C9 başlatıldı (kaynak: A, süre: 10 ms)
+[+60.001288s] [INFO    ] Simülasyon süresi (60 sn) doldu; temiz kapanış başlatılıyor...
+[+60.004354s] [INFO    ] Üretici P7 temiz biçimde sonlandı (üretilen: 5828)
+[+60.004376s] [INFO    ] Üretici P4 temiz biçimde sonlandı (üretilen: 5828)
+[+60.004399s] [INFO    ] Üretici P1 temiz biçimde sonlandı (üretilen: 5828)
+[+60.004451s] [INFO    ] Tüketici C5 temiz biçimde sonlandı (tüketilen: 5827, üretilen: 0)
+[+60.004513s] [INFO    ] Üretici P8 temiz biçimde sonlandı (üretilen: 5827)
+[+60.004536s] [INFO    ] Tüketici C1 temiz biçimde sonlandı (tüketilen: 5828, üretilen: 0)
+[+60.004556s] [INFO    ] Üretici P9 temiz biçimde sonlandı (üretilen: 5828)
+[+60.004592s] [INFO    ] Tüketici C7 temiz biçimde sonlandı (tüketilen: 5828, üretilen: 0)
+[+60.004597s] [INFO    ] Tüketici C6 temiz biçimde sonlandı (tüketilen: 5828, üretilen: 0)
+[+60.004617s] [INFO    ] Üretici P10 temiz biçimde sonlandı (üretilen: 5828)
+[+60.004634s] [INFO    ] Tüketici C3 temiz biçimde sonlandı (tüketilen: 5827, üretilen: 0)
+[+60.004638s] [INFO    ] Üretici P5 temiz biçimde sonlandı (üretilen: 5828)
+[+60.004655s] [INFO    ] Üretici P2 temiz biçimde sonlandı (üretilen: 5828)
+[+60.004764s] [INFO    ] Üretici P6 temiz biçimde sonlandı (üretilen: 5828)
+[+60.004846s] [INFO    ] Tüketici C10 temiz biçimde sonlandı (tüketilen: 5828, üretilen: 0)
+[+60.005010s] [INFO    ] Tüketici C8 temiz biçimde sonlandı (tüketilen: 5828, üretilen: 0)
+[+60.005013s] [INFO    ] Tüketici C4 temiz biçimde sonlandı (tüketilen: 5828, üretilen: 0)
+[+60.005087s] [INFO    ] Tüketici C9 temiz biçimde sonlandı (tüketilen: 5828, üretilen: 0)
+[+60.005165s] [INFO    ] Tüketici C2 temiz biçimde sonlandı (tüketilen: 5828, üretilen: 0)
+[+60.005226s] [INFO    ] Üretici P3 temiz biçimde sonlandı (üretilen: 5828)
+[+60.005421s] [STATS   ] ==========================================================================
+[+60.005423s] [STATS   ]                     PERFORMANS VE KİLİTLENME ANALİZ ÖZETİ                 
+[+60.005424s] [STATS   ] ==========================================================================
+[+60.005426s] [STATS   ] Gerçek Çalışma Süresi       : 60.005 sn (Hedef: 60 sn)
+[+60.005427s] [STATS   ] Toplam Üretilen Öğe         : 58279 (Verim: 971.24 öğe/sn)
+[+60.005458s] [STATS   ] Toplam Tüketilen Öğe        : 58278 (Verim: 971.22 öğe/sn)
+[+60.005460s] [STATS   ] Ortalama Bekleme Süresi     : 0.043 ms/girişim (En yüksek: 10.413 ms)
+[+60.005462s] [STATS   ] İş Parçacığı Bloke Süresi   : Toplam 101.265 ms | Ort: 5.063 ms/thread | Uzun bloke (>200ms): 0
+[+60.005463s] [STATS   ] Kilitlenme (Deadlock)       : 0 adet (Sıklık: 0.00 adet/dk) | Kurtarma: 0 | Geri çekilme: 0
+[+60.005464s] [STATS   ] WFG Tarama / Çekişme        : 2332 tarama | Toplam kaynak çekişmesi: 13374
+[+60.005466s] [STATS   ] CPU Kullanımı               : 5.489 sn (Kullanıcı: 2.121 sn, Sistem: 3.369 sn, Oran: 9.15%)
+[+60.005467s] [STATS   ] --------------------------------------------------------------------------
+[+60.005468s] [STATS   ] Tampon Bazlı Durum:
+[+60.005469s] [STATS   ]   Tampon A    [kap:20, kalan: 1] -> Üretim:  58279 | Tüketim:  58278 | Kilit: 116557 | Çekişme: 13374
+[+60.005470s] [STATS   ] --------------------------------------------------------------------------
+[+60.005471s] [STATS   ] İş Parçacığı Bazlı Metrikler:
+[+60.005473s] [STATS   ]   Kimlik   Rol         Üretim Tüketim Ort.Bek(ms)   Bloke(ms) GeriÇek
+[+60.005474s] [STATS   ]   P1       Üretici       5828        0       0.035       0.000        0
+[+60.005476s] [STATS   ]   P2       Üretici       5828        0       0.034       0.000        0
+[+60.005477s] [STATS   ]   P3       Üretici       5828        0       0.040       0.000        0
+[+60.005478s] [STATS   ]   P4       Üretici       5828        0       0.034       0.000        0
+[+60.005479s] [STATS   ]   P5       Üretici       5828        0       0.039       0.000        0
+[+60.005481s] [STATS   ]   P6       Üretici       5828        0       0.036       0.000        0
+[+60.005482s] [STATS   ]   P7       Üretici       5828        0       0.036       0.000        0
+[+60.005483s] [STATS   ]   P8       Üretici       5827        0       0.032       0.000        0
+[+60.005484s] [STATS   ]   P9       Üretici       5828        0       0.039       0.000        0
+[+60.005485s] [STATS   ]   P10      Üretici       5828        0       0.009       0.000        0
+[+60.005487s] [STATS   ]   C1       Tüketici         0     5828       0.062      10.413        0
+[+60.005488s] [STATS   ]   C2       Tüketici         0     5828       0.059       9.956        0
+[+60.005490s] [STATS   ]   C3       Tüketici         0     5827       0.026      10.172        0
+[+60.005491s] [STATS   ]   C4       Tüketici         0     5828       0.058      10.066        0
+[+60.005492s] [STATS   ]   C5       Tüketici         0     5827       0.028      10.249        0
+[+60.005494s] [STATS   ]   C6       Tüketici         0     5828       0.059      10.109        0
+[+60.005495s] [STATS   ]   C7       Tüketici         0     5828       0.060       9.989        0
+[+60.005496s] [STATS   ]   C8       Tüketici         0     5828       0.059      10.112        0
+[+60.005497s] [STATS   ]   C9       Tüketici         0     5828       0.057      10.102        0
+[+60.005499s] [STATS   ]   C10      Tüketici         0     5828       0.058      10.096        0
+[+60.005499s] [STATS   ] ==========================================================================
